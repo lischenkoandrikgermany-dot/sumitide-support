@@ -104,3 +104,5 @@ details[open] summary::after { content:"−" }
   main { padding:0 0 20px }
   section { break-inside:avoid }
 }
+
+#widgets ol{padding-inline-start:1.55em;line-height:1.55}#widgets li{margin:0 0 .62em;padding-inline-start:.35em}
